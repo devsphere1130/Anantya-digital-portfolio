@@ -101,3 +101,6 @@
 .service-ticker:hover .ticker-track{animation-play-state:paused}
 @keyframes ticker-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}.ticker-track{animation:none}.service-ticker{overflow-x:auto;mask-image:none}.ticker-group[aria-hidden="true"]{display:none}.service-card:hover,.service-card:focus-visible,.service-card:hover .service-icon,.service-card:focus-visible .service-icon,.service-card:hover .card-arrow,.service-card:focus-visible .card-arrow{transform:none}}
+.sai-project .project-art img{width:170px;height:170px}
+.sai-project .project-funnel>div{position:relative}.sai-project .funnel-step{position:static}
+.sai-project .project-funnel>div:not(:last-child) .funnel-step:after{content:'';position:absolute;top:38px;bottom:-14px;left:17px;width:1px;height:auto;background:linear-gradient(var(--mint),#00e5a015)}
